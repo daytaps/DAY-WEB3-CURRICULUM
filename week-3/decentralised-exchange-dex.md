@@ -2,13 +2,13 @@
 
 ## **What are Crypto Exchanges?** <a href="#what-are-crypto-exchanges" id="what-are-crypto-exchanges"></a>
 
-<figure><img src="../assets/image-06.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image-06.png" alt=""><figcaption></figcaption></figure>
 
 Cryptocurrency exchanges serve as the trading platforms for cryptocurrencies, similar to how stock exchanges facilitate the trading of stocks and derivatives. They allow users to buy, sell, and trade blockchain-based tokens and coins.
 
 ## **Centralized vs. Decentralized Exchange** <a href="#centralized-vs.-decentralized-exchanges" id="centralized-vs.-decentralized-exchanges"></a>
 
-<figure><img src="../assets/image-07.png" alt=""><figcaption><p>CEX vs DEX</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image-07.png" alt=""><figcaption><p>CEX vs DEX</p></figcaption></figure>
 
 There are two main types of cryptocurrency exchanges: centralized exchanges (CEX) and decentralized exchanges (DEX).
 
@@ -16,7 +16,7 @@ There are two main types of cryptocurrency exchanges: centralized exchanges (CEX
 
 Centralized exchanges, such as Binance, CEX.io, and Coinbase Exchange, operate with their own order books. These exchanges record and authenticate cryptocurrency transactions within their platforms. They function similarly to traditional banks, offering services like trading, investments, and sometimes even crypto cards for use in physical stores.
 
-<figure><img src="../assets/image-08.png" alt=""><figcaption><p>CEX Order book</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image-08.png" alt=""><figcaption><p>CEX Order book</p></figcaption></figure>
 
 Centralized exchanges enforce a know-your-customer (KYC) policy to prevent financial fraud. They also provide a level of security through their network and protocols.
 
@@ -47,9 +47,9 @@ Understanding the differences between centralized and decentralized exchanges is
 
 There are several types of decentralized exchanges (DEXes), each with its own unique characteristics and mechanisms. Here are some common types:
 
-1. **(AMM)**: AMM DEXes use smart contracts to facilitate trades by matching buy and sell orders based on a mathematical formula. Users trade against liquidity pools rather than other traders. Examples include Uniswap, SushiSwap, and PancakeSwap.
+1.  **(AMM)**: AMM DEXes use smart contracts to facilitate trades by matching buy and sell orders based on a mathematical formula. Users trade against liquidity pools rather than other traders. Examples include Uniswap, SushiSwap, and PancakeSwap.
 
-   <figure><img src="../assets/image-09.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image-09.png" alt=""><figcaption></figcaption></figure>
 2. **Order Book DEX**: These DEXes use an order book to match buy and sell orders directly between users. However, they operate on a decentralized network, unlike centralized exchanges. Examples include IDEX and EtherDelta (now ForkDelta).
 3. **Token Swap DEX**: These DEXes allow users to swap one cryptocurrency for another directly, without the need for an order book or liquidity pool. They are often integrated into wallets or other platforms for convenience. Examples include Kyber Network and Changelly.
 4. **Liquidity Pool DEX**: These DEXes rely on liquidity providers who deposit funds into pools, which are then used to facilitate trades. Users can trade against these pools, and liquidity providers earn fees. Examples include Balancer and Curve Finance.

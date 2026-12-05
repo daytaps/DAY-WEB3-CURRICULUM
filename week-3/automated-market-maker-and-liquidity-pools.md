@@ -9,14 +9,14 @@ An **Automated Market Maker (AMM)** is a protocol that automatically sets the pr
 ### **Key Features of AMMs**
 
 1. **Constant Product Formula**
-   * One of the most common formulas used in AMMs, particularly in platforms like **Uniswap**, is the **constant product formula**. This formula is expressed as: \[ x \times y = k ] Here:
+   *   One of the most common formulas used in AMMs, particularly in platforms like **Uniswap**, is the **constant product formula**. This formula is expressed as: \[ x \times y = k ] Here:
 
-     * **x** and **y** represent the quantities of two tokens in a pool (e.g., ETH and DAI).
-     * **k** is a constant that remains unchanged, meaning the product of the quantities of the two tokens must always equal **k**.
+       * **x** and **y** represent the quantities of two tokens in a pool (e.g., ETH and DAI).
+       * **k** is a constant that remains unchanged, meaning the product of the quantities of the two tokens must always equal **k**.
 
-     This formula creates a **price curve** that changes as traders interact with the pool. If a trader buys a large amount of one token, its price goes up relative to the other token because the pool balances the remaining amounts to keep ( x \times y = k ) constant.
+       This formula creates a **price curve** that changes as traders interact with the pool. If a trader buys a large amount of one token, its price goes up relative to the other token because the pool balances the remaining amounts to keep ( x \times y = k ) constant.
 
-     * **Example**: Let’s say a pool has 100 ETH and 10,000 DAI. With Uniswap's constant product formula, if someone wants to buy 10 ETH from the pool, they’ll have to deposit enough DAI to offset the reduced ETH in the pool, raising the price of ETH for the next trade. This self-adjusting mechanism ensures the pool never runs out of either token.
+       * **Example**: Let’s say a pool has 100 ETH and 10,000 DAI. With Uniswap's constant product formula, if someone wants to buy 10 ETH from the pool, they’ll have to deposit enough DAI to offset the reduced ETH in the pool, raising the price of ETH for the next trade. This self-adjusting mechanism ensures the pool never runs out of either token.
 2. **No Order Book**
    * Traditional exchanges rely on order books, where traders match buy and sell orders. In an AMM, trades happen directly against the liquidity in the pool, and prices adjust automatically based on the current supply and demand in that pool. This structure simplifies the user experience and allows anyone to participate in trading without requiring counterparties.
 3. **Liquidity Providers (LPs)**
@@ -25,13 +25,13 @@ An **Automated Market Maker (AMM)** is a protocol that automatically sets the pr
 
 An Automated Market Maker (AMM) is a type of decentralized exchange (DEX) mechanism that relies on mathematical formulas and algorithms to facilitate the trading of cryptocurrencies. Unlike traditional exchanges where buy and sell orders are matched by order books, AMMs use liquidity pools.
 
-<figure><img src="../assets/image-02.png" alt=""><figcaption><p>AMM</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image-02.png" alt=""><figcaption><p>AMM</p></figcaption></figure>
 
 In an AMM, users trade against a liquidity pool rather than against other users. Liquidity providers deposit pairs of tokens into these pools, and the AMM's algorithm sets the price of the tokens based on a predetermined formula (usually a constant product formula, such as the one used in Uniswap). The formula ensures that as one token is bought, its price increases, and as it is sold, its price decreases, maintaining a balance in the pool.
 
 Key features of AMMs include:
 
-<figure><img src="../assets/image-03.png" alt=""><figcaption><p>AMM: Product formula</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image-03.png" alt=""><figcaption><p>AMM: Product formula</p></figcaption></figure>
 
 1. **Constant Product Formula**: The most common formula used in AMMs, where the product of the number of tokens in each pool remains constant. This ensures that the value of one token increases as its supply decreases.
 2. **No Order Book**: AMMs do not use traditional order books to match buy and sell orders. Instead, they rely on the liquidity pool's reserves to determine prices.
@@ -45,7 +45,7 @@ Liquidity pools and liquidity providers are fundamental components of decentrali
 
 LPs
 
-<figure><img src="../assets/image-04.png" alt=""><figcaption><p>LPs</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image-04.png" alt=""><figcaption><p>LPs</p></figcaption></figure>
 
 1. **Liquidity Pools**: A liquidity pool is a smart contract-based pool of tokens locked into a decentralized exchange. These pools are used to facilitate trading on the platform. Liquidity pools enable users to trade cryptocurrencies without needing a traditional order book. Instead, trades are executed against the pool, which contains reserves of various tokens.
 2. **Liquidity Providers**: Liquidity providers are users who contribute funds to the liquidity pools. They do this by depositing an equal value of two tokens (e.g., ETH and DAI) into a pool, which allows traders to swap between these tokens. Liquidity providers earn a portion of the trading fees generated by the pool in proportion to their share of the total liquidity.
@@ -59,7 +59,7 @@ Key points about liquidity pools and providers:
 
 Liquidity pools and providers play a crucial role in the functioning of decentralized exchanges by enabling users to trade cryptocurrencies efficiently and with minimal slippage.
 
-<figure><img src="../assets/image-05.png" alt=""><figcaption><p>DEX LPs</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image-05.png" alt=""><figcaption><p>DEX LPs</p></figcaption></figure>
 
 ## Liquidity Pools (LPs) and Providers
 
@@ -79,20 +79,20 @@ Liquidity pools and providers play a crucial role in the functioning of decentra
 
 ## AMMs in Action:
 
-1. **Uniswap**
+1.  **Uniswap**
 
-   * Uniswap pioneered the constant product AMM model, making it one of the most popular DEXs today. Liquidity pools on Uniswap operate under the constant product formula, and users can trade tokens or provide liquidity in exchange for trading fees and **UNI** governance tokens.
+    * Uniswap pioneered the constant product AMM model, making it one of the most popular DEXs today. Liquidity pools on Uniswap operate under the constant product formula, and users can trade tokens or provide liquidity in exchange for trading fees and **UNI** governance tokens.
 
-   [Uniswap Link](https://uniswap.org/)
-2. **Balancer**
+    [Uniswap Link](https://uniswap.org/)
+2.  **Balancer**
 
-   * Balancer allows users to create customized liquidity pools with more than two tokens and variable token weightings, offering more flexibility for LPs. This platform is ideal for traders looking to diversify across multiple assets or hedge against volatility in certain markets.
+    * Balancer allows users to create customized liquidity pools with more than two tokens and variable token weightings, offering more flexibility for LPs. This platform is ideal for traders looking to diversify across multiple assets or hedge against volatility in certain markets.
 
-   [Balancer Link](https://balancer.fi/)
-3. **SushiSwap**
+    [Balancer Link](https://balancer.fi/)
+3.  **SushiSwap**
 
-   * Based on Uniswap’s AMM model, SushiSwap also incorporates liquidity pools and offers rewards in **SUSHI** tokens, providing LPs with added incentives to maintain liquidity in their pools.
+    * Based on Uniswap’s AMM model, SushiSwap also incorporates liquidity pools and offers rewards in **SUSHI** tokens, providing LPs with added incentives to maintain liquidity in their pools.
 
-   [SushiSwap Link](https://sushi.com/)
+    [SushiSwap Link](https://sushi.com/)
 
 AMMs and liquidity pools have revolutionized decentralized trading by making it accessible, efficient, and inclusive. While AMMs provide convenience, LPs need to be aware of risks like impermanent loss. However, the growth of DeFi continues to create more robust solutions, and AMMs play a foundational role in making trading more accessible to users worldwide.

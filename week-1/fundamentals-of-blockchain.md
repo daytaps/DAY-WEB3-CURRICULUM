@@ -41,7 +41,7 @@ Learning about smart contracts is essential for anyone interested in blockchain 
 
 Practice compiling your smart contracts to bytecode, testing them in a local development environment, and finally deploying them to a blockchain network. Testing is crucial to ensure that your smart contracts behave as expected before deploying them to a live network, as deployed smart contracts are immutable.
 
-<figure><img src="../assets/image-01.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image-01.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
