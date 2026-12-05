@@ -1,0 +1,10 @@
+# GitBook export junk / local-only files
+.firecrawl/
+gitbook-import.zip
+Web 3.0 _ Curriculum.html
+Web 3.0 _ Curriculum_files/
+download.py
+
+# OS files
+Thumbs.db
+.DS_Store
