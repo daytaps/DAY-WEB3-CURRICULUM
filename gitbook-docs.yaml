@@ -1,5 +1,4 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
-version: 1
 site:
   title: Web3 Dev Curriculum
   structure:
@@ -8,5 +7,11 @@ site:
       title: Curriculum
       path: curriculum
       default: true
+      content:
+        directory: ./
+    - type: space
+      key: space-1
+      title: Curriculum
+      path: curriculum-1
       content:
         directory: ./
